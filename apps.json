@@ -27,12 +27,12 @@
       },
       "versions": [
         {
-          "version": "2.3",
-          "buildVersion": "6",
-          "date": "2026-12-29T04:10:50Z",
-          "localizedDescription": "La app ahora está en español y en inglés, según el idioma del iPhone. Hay trofeos por la cantidad de elementos eliminados. Podés ver primero las fotos y videos más pesados.\n\nThe app is now in English and Spanish, following your iPhone's language. There are trophies for the number of items you delete. You can see your largest photos and videos first.",
-          "downloadURL": "https://clct-2528.github.io/swipe-and-clean/descargas/SwipeAndClean-2.3-6.ipa",
-          "size": 756506,
+          "version": "2.4",
+          "buildVersion": "7",
+          "date": "2026-12-29T13:25:56Z",
+          "localizedDescription": "La app está en español y en inglés, según el idioma del iPhone. Hay trofeos por la cantidad que elimines, ahora más simples, con el número solo. Podés ver primero las fotos y videos más pesados.\n\nThe app is in English and Spanish, following your iPhone's language. There are trophies for how much you delete, now simpler, with just the number. You can see your largest photos and videos first.",
+          "downloadURL": "https://clct-2528.github.io/swipe-and-clean/descargas/SwipeAndClean-2.4-7.ipa",
+          "size": 757599,
           "minOSVersion": "16.0"
         }
       ]
