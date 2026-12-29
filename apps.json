@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "2.5",
+          "buildVersion": "8",
+          "date": "2026-12-29T13:44:54Z",
+          "localizedDescription": "Trofeos por usar la app varios días seguidos: 1 semana, 2 semanas y 1 mes. Y si eliminás 1.000 elementos o más, podés bancar la app. Es voluntario.\n\nTrophies for using the app several days in a row: 1 week, 2 weeks, and 1 month. And once you've deleted 1,000 items, you can support the app. It's optional.",
+          "downloadURL": "https://clct-2528.github.io/swipe-and-clean/descargas/SwipeAndClean-2.5-8.ipa",
+          "size": 796811,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.4",
           "buildVersion": "7",
           "date": "2026-12-29T13:25:56Z",
