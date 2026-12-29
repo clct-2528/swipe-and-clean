@@ -1,0 +1,42 @@
+{
+  "name": "Swipe & Clean",
+  "subtitle": "Limpiá la galería · Clean up your photos",
+  "description": "La fuente oficial de Swipe & Clean, hecha por Lucho.\n\nThe official Swipe & Clean source, made by Lucho.",
+  "iconURL": "https://clct-2528.github.io/swipe-and-clean/icono.png",
+  "website": "https://clct-2528.github.io/swipe-and-clean/",
+  "tintColor": "#ED3B36",
+  "featuredApps": [
+    "com.lucho.swipefotos"
+  ],
+  "apps": [
+    {
+      "name": "Swipe & Clean",
+      "bundleIdentifier": "com.lucho.swipefotos",
+      "developerName": "Lucho",
+      "subtitle": "Limpiá la galería · Clean up your photos",
+      "localizedDescription": "Deslizá a la derecha para guardar y a la izquierda para borrar. Ordená tus fotos y videos por meses, por años o al azar, y mirá cuánto espacio liberaste.\n\nTus fotos no salen de tu iPhone.\n\nEnglish: Swipe right to keep and left to delete. Go through your photos and videos by month, by year or at random, and see how much space you've freed. Your photos never leave your iPhone.",
+      "iconURL": "https://clct-2528.github.io/swipe-and-clean/icono.png",
+      "tintColor": "#ED3B36",
+      "category": "photo-video",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "To organize your photos into albums.",
+          "NSPhotoLibraryUsageDescription": "To show you your photos and videos, delete the ones you choose, and fix their dates and albums."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.3",
+          "buildVersion": "6",
+          "date": "2026-12-29T04:10:50Z",
+          "localizedDescription": "La app ahora está en español y en inglés, según el idioma del iPhone. Hay trofeos por la cantidad de elementos eliminados. Podés ver primero las fotos y videos más pesados.\n\nThe app is now in English and Spanish, following your iPhone's language. There are trophies for the number of items you delete. You can see your largest photos and videos first.",
+          "downloadURL": "https://clct-2528.github.io/swipe-and-clean/descargas/SwipeAndClean-2.3-6.ipa",
+          "size": 756506,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
