@@ -37,3 +37,5 @@ code{word-break:break-all;background:#fff;border:1px solid var(--linea);border-r
 footer{padding:36px 0 60px;color:var(--gris)}
 [hidden]{display:none!important}
 .idioma{display:inline-block;margin-bottom:18px;color:var(--tinta);font-weight:700}
+.qr{display:flex;gap:18px;align-items:center}
+.qr svg{width:132px;height:132px;background:#fff;border-radius:10px;flex:none}
