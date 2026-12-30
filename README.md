@@ -8,3 +8,6 @@ Para publicar una versión nueva:
 
 El número de versión o de compilación tiene que subir, y el identificador de la app no puede cambiar.
 La página lee `apps.json` para mostrar la versión y armar los botones de descarga.
+
+Si cambiás `pagina.js` o `estilo.css`, cambiá también el `?v=` en `index.html` y `en/index.html`.
+Si no, quien haya entrado hace poco ve la página nueva con el código viejo.
