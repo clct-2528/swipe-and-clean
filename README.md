@@ -7,4 +7,4 @@ Para publicar una versión nueva:
     python3 herramientas/actualizar.py ruta/a/la.ipa "Qué cambió"
 
 El número de versión o de compilación tiene que subir, y el identificador de la app no puede cambiar.
-SideStore lee `apps.json` y muestra la actualización en cada iPhone.
+La página lee `apps.json` para mostrar la versión y armar los botones de descarga.

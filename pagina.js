@@ -5,9 +5,7 @@
   function guardar() { try { localStorage.setItem('pasos', JSON.stringify(guardado)); } catch (e) {} }
 
   var esIphone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-  document.getElementById('agregar').hidden = !esIphone;
-  document.getElementById('agregar-no').hidden = esIphone;
-  document.getElementById('qr').hidden = esIphone;
+  document.getElementById('en-celu').hidden = !esIphone;
 
   document.querySelector('.idioma').addEventListener('click', function () { guardado.idioma = this.lang; guardar(); });
 
@@ -32,6 +30,6 @@
     var fecha = new Date(v.date).toLocaleDateString(ingles ? 'en-US' : 'es-AR', { day: 'numeric', month: 'long', year: 'numeric' });
     p.textContent = ingles ? 'Version ' + v.version + ', ' + fecha : 'Versión ' + v.version + ', del ' + fecha;
     p.hidden = false;
-    document.getElementById('ipa').href = v.downloadURL;
+    document.querySelectorAll('[data-ipa]').forEach(function (a) { a.href = v.downloadURL; });
   }).catch(function () {});
 })();
