@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "2.8",
+          "buildVersion": "11",
+          "date": "2026-12-30T15:05:12Z",
+          "localizedDescription": "Los álbumes que creás en la app aparecen enseguida para la foto siguiente, y el último usado queda a un toque. Los íconos se ven mejor sobre fotos claras.\n\nAlbums you create in the app show up right away for the next photo, and the last one you used is one tap away. Icons are easier to see on bright photos.",
+          "downloadURL": "https://clct-2528.github.io/swipe-and-clean/descargas/SwipeAndClean-2.8-11.ipa",
+          "size": 862745,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7",
           "buildVersion": "10",
           "date": "2026-12-30T14:07:26Z",
