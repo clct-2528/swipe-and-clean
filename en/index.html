@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Swipe &amp; Clean for iPhone</title>
-<meta name="description" content="Clean up your iPhone photo library by swiping. Free download with step-by-step instructions. You need a computer.">
+<title>Swipe &amp; Clean</title>
+<meta name="description" content="Clean up your photo library by swiping. Free download with step-by-step instructions. iPhone users need a computer.">
 <link rel="icon" href="../icono.png">
 <link rel="apple-touch-icon" href="../icono.png">
 <link rel="alternate" hreflang="es" href="../">
-<meta property="og:title" content="Swipe &amp; Clean for iPhone">
+<meta property="og:title" content="Swipe &amp; Clean">
 <meta property="og:description" content="Clean up your photo library by swiping. Free, with step-by-step instructions.">
 <meta property="og:image" content="https://clct-2528.github.io/swipe-and-clean/icono.png">
 <link rel="stylesheet" href="../estilo.css">
@@ -17,20 +17,39 @@
 <header><div class="w">
   <a class="idioma" href="../" lang="es">Español</a>
   <h1>swipe &amp; clean</h1>
-  <p>Clean up your iPhone photo library by swiping: right to keep, left to delete. It's free, and your photos never leave your phone.</p>
+  <p>Clean up your photo library by swiping: right to keep, left to delete. It's free, and your photos never leave your phone.</p>
   <p class="dato" id="version" style="color:var(--tinta);margin-top:14px" hidden></p>
 </div></header>
 
 <main>
+<section data-vista="inicio"><div class="w">
+  <h2>Which phone do you have?</h2>
+  <nav class="opciones" aria-label="Which phone do you have?"><a href="#iphone">I have an iPhone</a><a href="#android">I have an Android</a></nav>
+</div></section>
+
+<section data-vista="android"><div class="w">
+  <a class="volver" href="#">‹ Back</a>
+  <h2>Android: coming soon</h2>
+  <p>We're still working on it. When it's ready, you'll be able to download it right here, without a computer.</p>
+</div></section>
+
+<section data-vista="iphone"><div class="w">
+  <a class="volver" href="#">‹ Back</a>
+  <h2>You'll need a computer</h2>
+  <p>There's no way around it: you need one to install the app and to renew it once a week. Pick one you always have around.</p>
+  <div class="nota" data-celu hidden><p><b>Continue on the computer.</b> The app goes to the iPhone over the cable. Open this address there: <b style="display:inline-block">clct-2528.github.io/swipe-and-clean</b></p></div>
+  <h3 style="margin-top:26px">Is your computer Windows or Mac?</h3>
+  <nav class="opciones" aria-label="Is your computer Windows or Mac?"><a href="#windows">Windows</a><a href="#mac">Mac</a></nav>
+  <p class="dato" style="margin-top:14px">Not sure? If it has an Apple logo, it's a Mac. If not, it's almost certainly Windows.</p>
+</div></section>
+
+<div data-vista="windows mac">
 <section><div class="w">
-  <div class="nota" id="en-celu" hidden><p><b>Open this page on a computer.</b> The app goes to the iPhone over the cable, so almost everything happens there.</p></div>
-  <h2>Which computer will you use?</h2>
-  <p><b>You need a computer</b>, both to install the app and to renew it once a week. Pick one you always have around.</p>
-  <div class="compus" role="group" aria-label="Type of computer">
-    <button type="button" data-elegir="windows" aria-pressed="true">Windows</button>
-    <button type="button" data-elegir="mac" aria-pressed="false">Mac</button>
-  </div>
-  <h3 style="margin-top:30px">Have these ready</h3>
+  <a class="volver" href="#iphone">‹ Change computer</a>
+  <h2><span data-para="windows">Install with Windows</span><span data-para="mac">Install with a Mac</span></h2>
+  <p>Already installed it? <a href="#" data-ir="semana">Go straight to renewing it.</a></p>
+  <div class="nota" data-celu hidden><p><b>Continue on the computer.</b> The app goes to the iPhone over the cable. Open this address there: <b style="display:inline-block">clct-2528.github.io/swipe-and-clean</b></p></div>
+  <h3 style="margin-top:26px">Have these ready</h3>
   <ul class="lista">
     <li>Your iPhone, with iOS 16 or later.</li>
     <li>The cable to connect it to the computer.</li>
@@ -77,6 +96,7 @@
   <li><input type="checkbox" id="i6" aria-labelledby="t-i6"><div>
     <h3 id="t-i6">Connect the iPhone with the cable</h3>
     <p>Unlock it. If it asks whether you trust this computer, tap <b class="t">Trust</b> and enter your passcode.</p>
+    <p class="dato" data-para="mac">If the Mac asks whether to allow the accessory to connect, click <b>Allow</b>.</p>
   </div></li>
   <li><input type="checkbox" id="i7" aria-labelledby="t-i7"><div>
     <h3 id="t-i7">Choose the app in Sideloadly</h3>
@@ -107,7 +127,7 @@
   </div></li>
 </ol></div>
 
-<div class="banda b5"><div class="w"><h2>Once a week</h2><p>So it keeps opening</p></div></div>
+<div class="banda b5" id="semana"><div class="w"><h2>Once a week</h2><p>So it keeps opening</p></div></div>
 <div class="w">
   <p style="margin-top:22px">Apple makes apps installed this way expire after 7 days. To renew it, <b>repeat part 2</b>: cable, file, your Apple ID and <b class="t">Start</b>. It takes a minute, and you get the latest version too.</p>
   <ul class="lista">
@@ -121,17 +141,18 @@
 
 <section><div class="w">
   <h2>If something goes wrong</h2>
-  <details><summary>Sideloadly can't find the iPhone (it says “no devices detected”)</summary><p>Unlock it, unplug the cable and plug it back in, and tap <b>Trust</b> if it asks. <span data-para="windows">Open iTunes and see if it detects the iPhone. If not, restart the computer. </span><span data-para="mac" hidden></span>If that doesn't help, try another USB port or cable: some only charge.</p></details>
-  <details><summary>It won't let me sign in</summary><p>Check your email and password, including capital letters, and make sure you have the latest version of Sideloadly. If the error mentions <b>Anisette</b>, wait a few minutes and try again.</p></details>
+  <details><summary>Sideloadly can't find the iPhone (it says “no devices detected”)</summary><p>Unlock it, unplug the cable and plug it back in, and tap <b>Trust</b> if it asks. <span data-para="windows">Open iTunes and see if it detects the iPhone. If not, restart the computer. </span><span data-para="mac" hidden>Open Finder, select your iPhone in the sidebar and click <b>Trust</b>. </span>If that doesn't help, try another USB port or cable: some only charge.</p></details>
+  <details><summary>It won't let me sign in</summary><p>Check your email and password, including capital letters, and make sure you have the latest version of Sideloadly. If the error mentions <b>Anisette</b>, wait a few minutes and try again.<span data-para="mac"> If it keeps happening, open Sideloadly's settings, choose <b>Fake Anisette</b> and try once more.</span></p></details>
   <details><summary>Developer Mode doesn't appear</summary><p>It only appears after you install the app from the computer. If you already did, close Settings completely and open it again.</p></details>
   <details><summary>The app says it's no longer available or won't open</summary><p>The 7 days are up. Repeat part 2, without deleting it.</p></details>
   <details><summary>It says I've reached the maximum number of apps</summary><p>With a free account, Apple allows three apps installed this way. You'll need to remove another one.</p></details>
   <details><summary>I'm borrowing the computer</summary><p>That works, but you'll need it again every week. When you finish, make sure Sideloadly hasn't kept your Apple ID.</p></details>
-  <details><summary>I have an iPad or an Android phone</summary><p>The steps are the same on iPad. It isn't available for Android yet.</p></details>
+  <details><summary>I have an iPad</summary><p>The steps are the same.</p></details>
   <p style="margin-top:22px">None of these? Send Lucho a screenshot of the error on <a href="https://www.instagram.com/luchociattino" target="_blank" rel="noopener">Instagram, @luchociattino</a>.</p>
 </div></section>
+</div>
 </main>
-<footer><div class="w"><p>Made by Lucho. The steps follow the <a href="https://sideloadly.io/faq.html" target="_blank" rel="noopener">Sideloadly FAQ</a>.</p></div></footer>
+<footer><div class="w"><p>Made by Lucho. <span data-vista="windows mac">The steps follow the <a href="https://sideloadly.io/faq.html" target="_blank" rel="noopener">Sideloadly FAQ</a>.</span></p></div></footer>
 
 <script src="../pagina.js"></script>
 </body>

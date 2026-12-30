@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Swipe &amp; Clean para iPhone</title>
-<meta name="description" content="Limpiá la galería del iPhone deslizando. Descarga gratis e instructivo paso a paso. Hace falta una computadora.">
+<title>Swipe &amp; Clean</title>
+<meta name="description" content="Limpiá la galería del celu deslizando. Descarga gratis e instructivo paso a paso. Para iPhone hace falta una computadora.">
 <link rel="icon" href="icono.png">
 <link rel="apple-touch-icon" href="icono.png">
-<meta property="og:title" content="Swipe &amp; Clean para iPhone">
+<meta property="og:title" content="Swipe &amp; Clean">
 <meta property="og:description" content="Limpiá la galería deslizando. Gratis, con instructivo paso a paso.">
 <meta property="og:image" content="https://clct-2528.github.io/swipe-and-clean/icono.png">
 <link rel="alternate" hreflang="en" href="en/">
 <script>
 try {
   var g = JSON.parse(localStorage.getItem('pasos') || '{}');
-  if (!g.idioma && !/^es/i.test(navigator.language || 'es')) location.replace('en/');
+  if (!g.idioma && !/^es/i.test(navigator.language || 'es')) location.replace('en/' + location.hash);
 } catch (e) {}
 </script>
 <link rel="stylesheet" href="estilo.css">
@@ -23,20 +23,39 @@ try {
 <header><div class="w">
   <a class="idioma" href="en/" lang="en">English</a>
   <h1>swipe &amp; clean</h1>
-  <p>Limpiá la galería del iPhone deslizando: a la derecha guardás, a la izquierda borrás. Es gratis y tus fotos no salen de tu celular.</p>
+  <p>Limpiá la galería del celu deslizando: a la derecha guardás, a la izquierda borrás. Es gratis y tus fotos no salen de tu celular.</p>
   <p class="dato" id="version" style="color:var(--tinta);margin-top:14px" hidden></p>
 </div></header>
 
 <main>
+<section data-vista="inicio"><div class="w">
+  <h2>¿Qué celular tenés?</h2>
+  <nav class="opciones" aria-label="¿Qué celular tenés?"><a href="#iphone">Tengo iPhone</a><a href="#android">Tengo Android</a></nav>
+</div></section>
+
+<section data-vista="android"><div class="w">
+  <a class="volver" href="#">‹ Volver</a>
+  <h2>Android: próximamente</h2>
+  <p>Todavía la estamos haciendo. Cuando esté lista, la vas a poder bajar desde acá mismo, sin computadora.</p>
+</div></section>
+
+<section data-vista="iphone"><div class="w">
+  <a class="volver" href="#">‹ Volver</a>
+  <h2>Vas a necesitar una computadora</h2>
+  <p>Hace falta sí o sí, para instalar la app y para renovarla una vez por semana. Mejor una que tengas siempre a mano.</p>
+  <div class="nota" data-celu hidden><p><b>Seguí desde la computadora.</b> La app se pasa al iPhone con el cable. Abrí ahí esta dirección: <b style="display:inline-block">clct-2528.github.io/swipe-and-clean</b></p></div>
+  <h3 style="margin-top:26px">¿Tu computadora es Windows o Mac?</h3>
+  <nav class="opciones" aria-label="¿Tu computadora es Windows o Mac?"><a href="#windows">Windows</a><a href="#mac">Mac</a></nav>
+  <p class="dato" style="margin-top:14px">¿No sabés? Si tiene una manzanita, es Mac. Si no, casi seguro es Windows.</p>
+</div></section>
+
+<div data-vista="windows mac">
 <section><div class="w">
-  <div class="nota" id="en-celu" hidden><p><b>Abrí esta página en una computadora.</b> La app se pasa al iPhone con el cable, así que casi todo se hace desde ahí.</p></div>
-  <h2>¿Qué computadora vas a usar?</h2>
-  <p><b>Hace falta una computadora sí o sí</b>, para instalar la app y para renovarla una vez por semana. Mejor una que tengas siempre a mano.</p>
-  <div class="compus" role="group" aria-label="Tipo de computadora">
-    <button type="button" data-elegir="windows" aria-pressed="true">Windows</button>
-    <button type="button" data-elegir="mac" aria-pressed="false">Mac</button>
-  </div>
-  <h3 style="margin-top:30px">Tené a mano</h3>
+  <a class="volver" href="#iphone">‹ Cambiar de computadora</a>
+  <h2><span data-para="windows">Instalar con Windows</span><span data-para="mac">Instalar con Mac</span></h2>
+  <p>¿Ya la tenés instalada? <a href="#" data-ir="semana">Andá directo a renovarla.</a></p>
+  <div class="nota" data-celu hidden><p><b>Seguí desde la computadora.</b> La app se pasa al iPhone con el cable. Abrí ahí esta dirección: <b style="display:inline-block">clct-2528.github.io/swipe-and-clean</b></p></div>
+  <h3 style="margin-top:26px">Tené a mano</h3>
   <ul class="lista">
     <li>Tu iPhone, con iOS 16 o más nuevo.</li>
     <li>El cable para conectarlo a la computadora.</li>
@@ -83,6 +102,7 @@ try {
   <li><input type="checkbox" id="i6" aria-labelledby="t-i6"><div>
     <h3 id="t-i6">Conectá el iPhone con el cable</h3>
     <p>Desbloquealo. Si pregunta si confiás en esta computadora, tocá <b class="t">Confiar</b> y poné el código.</p>
+    <p class="dato" data-para="mac">Si la Mac pregunta si permitís que se conecte el accesorio, tocá <b>Permitir</b>.</p>
   </div></li>
   <li><input type="checkbox" id="i7" aria-labelledby="t-i7"><div>
     <h3 id="t-i7">Elegí la app en Sideloadly</h3>
@@ -114,7 +134,7 @@ try {
   </div></li>
 </ol></div>
 
-<div class="banda b5"><div class="w"><h2>Una vez por semana</h2><p>Para que no deje de abrir</p></div></div>
+<div class="banda b5" id="semana"><div class="w"><h2>Una vez por semana</h2><p>Para que no deje de abrir</p></div></div>
 <div class="w">
   <p style="margin-top:22px">Apple hace que las apps instaladas así venzan a los 7 días. Para renovarla, <b>repetí la parte 2</b>: cable, el archivo, tu Apple ID y <b class="t">Start</b>. Tarda un minuto, y de paso te queda la última versión.</p>
   <ul class="lista">
@@ -128,17 +148,18 @@ try {
 
 <section><div class="w">
   <h2>Si algo falla</h2>
-  <details><summary>Sideloadly no encuentra el iPhone (dice «no devices detected»)</summary><p>Desbloquealo, desconectá y volvé a conectar el cable, y tocá <b>Confiar</b> si te lo pregunta. <span data-para="windows">Abrí iTunes y fijate si lo detecta. Si no, reiniciá la computadora. </span><span data-para="mac" hidden></span>Si sigue igual, probá con otra entrada USB u otro cable: algunos sólo cargan.</p></details>
-  <details><summary>No me deja iniciar sesión</summary><p>Fijate que el mail y la contraseña estén bien, con las mayúsculas, y que tengas la última versión de Sideloadly. Si el error habla de <b>Anisette</b>, esperá unos minutos y probá otra vez.</p></details>
+  <details><summary>Sideloadly no encuentra el iPhone (dice «no devices detected»)</summary><p>Desbloquealo, desconectá y volvé a conectar el cable, y tocá <b>Confiar</b> si te lo pregunta. <span data-para="windows">Abrí iTunes y fijate si lo detecta. Si no, reiniciá la computadora. </span><span data-para="mac" hidden>Abrí Finder, elegí tu iPhone en la barra de la izquierda y tocá <b>Confiar</b>. </span>Si sigue igual, probá con otra entrada USB u otro cable: algunos sólo cargan.</p></details>
+  <details><summary>No me deja iniciar sesión</summary><p>Fijate que el mail y la contraseña estén bien, con las mayúsculas, y que tengas la última versión de Sideloadly. Si el error habla de <b>Anisette</b>, esperá unos minutos y probá otra vez.<span data-para="mac"> Si sigue, abrí la configuración de Sideloadly, elegí <b>Fake Anisette</b> y volvé a intentar.</span></p></details>
   <details><summary>No aparece el modo de desarrollador</summary><p>Sólo aparece después de instalar la app desde la computadora. Si ya lo hiciste, cerrá Configuración del todo y volvé a entrar.</p></details>
   <details><summary>La app dice que ya no está disponible o no abre</summary><p>Pasaron los 7 días. Repetí la parte 2, sin borrarla.</p></details>
   <details><summary>Dice que llegué al máximo de apps</summary><p>Con una cuenta gratis, Apple permite tres apps instaladas de esta forma. Vas a tener que sacar otra.</p></details>
   <details><summary>La computadora es prestada</summary><p>Se puede, pero vas a tener que volver a usarla cada semana. Al terminar, fijate que Sideloadly no deje guardado tu Apple ID.</p></details>
-  <details><summary>Tengo un iPad o un Android</summary><p>En iPad los pasos son los mismos. Para Android todavía no está.</p></details>
+  <details><summary>Tengo un iPad</summary><p>Los pasos son los mismos.</p></details>
   <p style="margin-top:22px">¿No es nada de esto? Mandale a Lucho una captura del error por <a href="https://www.instagram.com/luchociattino" target="_blank" rel="noopener">Instagram, @luchociattino</a>.</p>
 </div></section>
+</div>
 </main>
-<footer><div class="w"><p>Hecha por Lucho. Los pasos siguen las <a href="https://sideloadly.io/faq.html" target="_blank" rel="noopener">preguntas frecuentes de Sideloadly</a>, que están en inglés.</p></div></footer>
+<footer><div class="w"><p>Hecha por Lucho. <span data-vista="windows mac">Los pasos siguen las <a href="https://sideloadly.io/faq.html" target="_blank" rel="noopener">preguntas frecuentes de Sideloadly</a>, que están en inglés.</span></p></div></footer>
 
 <script src="pagina.js"></script>
 </body>

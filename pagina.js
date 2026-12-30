@@ -5,19 +5,27 @@
   function guardar() { try { localStorage.setItem('pasos', JSON.stringify(guardado)); } catch (e) {} }
 
   var esIphone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-  document.getElementById('en-celu').hidden = !esIphone;
+  var esCelu = esIphone || /Android/.test(navigator.userAgent);
+  document.querySelectorAll('[data-celu]').forEach(function (e) { e.hidden = !esCelu; });
 
   document.querySelector('.idioma').addEventListener('click', function () { guardado.idioma = this.lang; guardar(); });
 
-  function elegir(cual) {
-    document.querySelectorAll('[data-para]').forEach(function (e) { e.hidden = e.dataset.para !== cual; });
-    document.querySelectorAll('[data-elegir]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.elegir === cual); });
-    guardado.compu = cual;
+  // La dirección guarda la elección: #iphone, #android, #windows o #mac.
+  var idioma = document.querySelector('.idioma'), otra = idioma.getAttribute('href');
+  function mostrar() {
+    var vista = location.hash.slice(1);
+    if (!/^(iphone|android|windows|mac)$/.test(vista)) vista = 'inicio';
+    document.querySelectorAll('[data-vista]').forEach(function (e) { e.hidden = e.dataset.vista.split(' ').indexOf(vista) < 0; });
+    document.querySelectorAll('[data-para]').forEach(function (e) { e.hidden = e.dataset.para !== vista; });
+    idioma.href = otra + (vista === 'inicio' ? '' : '#' + vista);
+    scrollTo(0, 0);
   }
-  document.querySelectorAll('[data-elegir]').forEach(function (b) {
-    b.addEventListener('click', function () { elegir(b.dataset.elegir); guardar(); });
+  addEventListener('hashchange', mostrar);
+  mostrar();
+
+  document.querySelectorAll('[data-ir]').forEach(function (a) {
+    a.addEventListener('click', function (ev) { ev.preventDefault(); document.getElementById(a.dataset.ir).scrollIntoView(); });
   });
-  elegir(guardado.compu || (/Macintosh/.test(navigator.userAgent) && !esIphone ? 'mac' : 'windows'));
 
   document.querySelectorAll('.pasos input').forEach(function (c) {
     function pintar() { c.closest('li').classList.toggle('hecho', c.checked); }
